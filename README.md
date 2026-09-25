@@ -1,9 +1,9 @@
 # About Hart
 
-AI-native full-stack engineer designing systems that connect people and technology. Educator, researcher, and immersive theater designer, now building software where these domains converge.
+I teach teams to teach themselves — starting with AI.
 
-**Currently building:** [Weft](https://github.com/hartphoenix/weft) — a developmental AI tutoring platform that tracks how people learn, matches interventions to gaps, and compounds human teaching rather than replacing it.
+**Currently building:** [Tether](https://github.com/hartphoenix/tether) — Like Google Docs comments for your agent's markdown files. Highlight a passage, leave a comment, and your coding agent replies in the same thread. Shipped as a packaged macOS app with a file organizer and optional agent skill.
 
-**Recently shipped:** [The Schelling Point](https://github.com/hartphoenix/schelling-points) — a cooperative multiplayer game where 20+ players converge on shared words in real time, scored via embedding-space centroids.
+**Recently shipped:** [Weft](https://github.com/hartphoenix/weft) — A system that tracks how the learner develops, matches interventions to developmental needs, and compounds the value of human teachers rather than replacing them. Multi-agent orchestration, learner state tracking, 10+ skills encoding pedagogical logic.
 
 [LinkedIn](https://linkedin.com/in/rhhart) · [Portfolio](https://hartphoenix.com)
